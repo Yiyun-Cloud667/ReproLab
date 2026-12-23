@@ -1,0 +1,18 @@
+ReproLab
+Copyright 2026 ReproLab contributors
+
+Original project code is licensed under the Apache License, Version 2.0.
+This grant excludes third-party software, datasets, private experiment files,
+and outputs governed by third-party model or data terms.
+
+Bundled third-party software retains its own notices and licenses. See
+THIRD-PARTY.txt in this repository, the license section in the
+offline document, and the accompanying package notices.
+
+UCI Machine Learning Repository datasets and derived measurements are
+attributed in DATA.md.
+The datasets are used under CC BY 4.0. The artificial diagnostic cases,
+data transformations and their limitations are explained there.
+No endorsement by the original authors or the competition is implied.
+
+This preview includes the classification benchmark and browser executor only.

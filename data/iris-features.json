@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "F001",
+    "group": "G001",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      5.1,
+      3.5,
+      1.4,
+      0.2
+    ]
+  },
+  {
+    "id": "F002",
+    "group": "G002",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      4.9,
+      3.0,
+      1.4,
+      0.2
+    ]
+  },
+  {
+    "id": "F003",
+    "group": "G003",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      4.7,
+      3.2,
+      1.3,
+      0.2
+    ]
+  },
+  {
+    "id": "F004",
+    "group": "G004",
+    "split": "test",
+    "truth": "Iris-setosa",
+    "x": [
+      4.6,
+      3.1,
+      1.5,
+      0.2
+    ]
+  },
+  {
+    "id": "F005",
+    "group": "G005",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      5.0,
+      3.6,
+      1.4,
+      0.2
+    ]
+  },
+  {
+    "id": "F006",
+    "group": "G006",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      5.4,
+      3.9,
+      1.7,
+      0.4
+    ]
+  },
+  {
+    "id": "F007",
+    "group": "G007",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      4.6,
+      3.4,
+      1.4,
+      0.3
+    ]
+  },
+  {
+    "id": "F008",
+    "group": "G008",
+    "split": "test",
+    "truth": "Iris-setosa",
+    "x": [
+      5.0,
+      3.4,
+      1.5,
+      0.2
+    ]
+  },
+  {
+    "id": "F009",
+    "group": "G009",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      4.4,
+      2.9,
+      1.4,
+      0.2
+    ]
+  },
+  {
+    "id": "F010",
+    "group": "G010",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      4.9,
+      3.1,
+      1.5,
+      0.1
+    ]
+  },
+  {
+    "id": "F011",
+    "group": "G011",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      5.4,
+      3.7,
+      1.5,
+      0.2
+    ]
+  },
+  {
+    "id": "F012",
+    "group": "G012",
+    "split": "test",
+    "truth": "Iris-setosa",
+    "x": [
+      4.8,
+      3.4,
+      1.6,
+      0.2
+    ]
+  },
+  {
+    "id": "F013",
+    "group": "G013",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      4.8,
+      3.0,
+      1.4,
+      0.1
+    ]
+  },
+  {
+    "id": "F014",
+    "group": "G014",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      4.3,
+      3.0,
+      1.1,
+      0.1
+    ]
+  },
+  {
+    "id": "F015",
+    "group": "G015",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      5.8,
+      4.0,
+      1.2,
+      0.2
+    ]
+  },
+  {
+    "id": "F016",
+    "group": "G016",
+    "split": "test",
+    "truth": "Iris-setosa",
+    "x": [
+      5.7,
+      4.4,
+      1.5,
+      0.4
+    ]
+  },
+  {
+    "id": "F017",
+    "group": "G017",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      5.4,
+      3.9,
+      1.3,
+      0.4
+    ]
+  },
+  {
+    "id": "F018",
+    "group": "G018",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      5.1,
+      3.5,
+      1.4,
+      0.3
+    ]
+  },
+  {
+    "id": "F019",
+    "group": "G019",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      5.7,
+      3.8,
+      1.7,
+      0.3
+    ]
+  },
+  {
+    "id": "F020",
+    "group": "G020",
+    "split": "test",
+    "truth": "Iris-setosa",
+    "x": [
+      5.1,
+      3.8,
+      1.5,
+      0.3
+    ]
+  },
+  {
+    "id": "F021",
+    "group": "G021",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      5.4,
+      3.4,
+      1.7,
+      0.2
+    ]
+  },
+  {
+    "id": "F022",
+    "group": "G022",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      5.1,
+      3.7,
+      1.5,
+      0.4
+    ]
+  },
+  {
+    "id": "F023",
+    "group": "G023",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      4.6,
+      3.6,
+      1.0,
+      0.2
+    ]
+  },
+  {
+    "id": "F024",
+    "group": "G024",
+    "split": "test",
+    "truth": "Iris-setosa",
+    "x": [
+      5.1,
+      3.3,
+      1.7,
+      0.5
+    ]
+  },
+  {
+    "id": "F025",
+    "group": "G025",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      4.8,
+      3.4,
+      1.9,
+      0.2
+    ]
+  },
+  {
+    "id": "F026",
+    "group": "G026",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      5.0,
+      3.0,
+      1.6,
+      0.2
+    ]
+  },
+  {
+    "id": "F027",
+    "group": "G027",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      5.0,
+      3.4,
+      1.6,
+      0.4
+    ]
+  },
+  {
+    "id": "F028",
+    "group": "G028",
+    "split": "test",
+    "truth": "Iris-setosa",
+    "x": [
+      5.2,
+      3.5,
+      1.5,
+      0.2
+    ]
+  },
+  {
+    "id": "F029",
+    "group": "G029",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      5.2,
+      3.4,
+      1.4,
+      0.2
+    ]
+  },
+  {
+    "id": "F030",
+    "group": "G030",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      4.7,
+      3.2,
+      1.6,
+      0.2
+    ]
+  },
+  {
+    "id": "F031",
+    "group": "G031",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      4.8,
+      3.1,
+      1.6,
+      0.2
+    ]
+  },
+  {
+    "id": "F032",
+    "group": "G032",
+    "split": "test",
+    "truth": "Iris-setosa",
+    "x": [
+      5.4,
+      3.4,
+      1.5,
+      0.4
+    ]
+  },
+  {
+    "id": "F033",
+    "group": "G033",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      5.2,
+      4.1,
+      1.5,
+      0.1
+    ]
+  },
+  {
+    "id": "F034",
+    "group": "G034",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      5.5,
+      4.2,
+      1.4,
+      0.2
+    ]
+  },
+  {
+    "id": "F035",
+    "group": "G035",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      4.9,
+      3.1,
+      1.5,
+      0.2
+    ]
+  },
+  {
+    "id": "F036",
+    "group": "G036",
+    "split": "test",
+    "truth": "Iris-setosa",
+    "x": [
+      5.0,
+      3.2,
+      1.2,
+      0.2
+    ]
+  },
+  {
+    "id": "F037",
+    "group": "G037",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      5.5,
+      3.5,
+      1.3,
+      0.2
+    ]
+  },
+  {
+    "id": "F038",
+    "group": "G038",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      4.9,
+      3.6,
+      1.4,
+      0.1
+    ]
+  },
+  {
+    "id": "F039",
+    "group": "G039",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      4.4,
+      3.0,
+      1.3,
+      0.2
+    ]
+  },
+  {
+    "id": "F040",
+    "group": "G040",
+    "split": "test",
+    "truth": "Iris-setosa",
+    "x": [
+      5.1,
+      3.4,
+      1.5,
+      0.2
+    ]
+  },
+  {
+    "id": "F041",
+    "group": "G041",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      5.0,
+      3.5,
+      1.3,
+      0.3
+    ]
+  },
+  {
+    "id": "F042",
+    "group": "G042",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      4.5,
+      2.3,
+      1.3,
+      0.3
+    ]
+  },
+  {
+    "id": "F043",
+    "group": "G043",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      4.4,
+      3.2,
+      1.3,
+      0.2
+    ]
+  },
+  {
+    "id": "F044",
+    "group": "G044",
+    "split": "test",
+    "truth": "Iris-setosa",
+    "x": [
+      5.0,
+      3.5,
+      1.6,
+      0.6
+    ]
+  },
+  {
+    "id": "F045",
+    "group": "G045",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      5.1,
+      3.8,
+      1.9,
+      0.4
+    ]
+  },
+  {
+    "id": "F046",
+    "group": "G046",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      4.8,
+      3.0,
+      1.4,
+      0.3
+    ]
+  },
+  {
+    "id": "F047",
+    "group": "G047",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      5.1,
+      3.8,
+      1.6,
+      0.2
+    ]
+  },
+  {
+    "id": "F048",
+    "group": "G048",
+    "split": "test",
+    "truth": "Iris-setosa",
+    "x": [
+      4.6,
+      3.2,
+      1.4,
+      0.2
+    ]
+  },
+  {
+    "id": "F049",
+    "group": "G049",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      5.3,
+      3.7,
+      1.5,
+      0.2
+    ]
+  },
+  {
+    "id": "F050",
+    "group": "G050",
+    "split": "train",
+    "truth": "Iris-setosa",
+    "x": [
+      5.0,
+      3.3,
+      1.4,
+      0.2
+    ]
+  },
+  {
+    "id": "F051",
+    "group": "G051",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      7.0,
+      3.2,
+      4.7,
+      1.4
+    ]
+  },
+  {
+    "id": "F052",
+    "group": "G052",
+    "split": "test",
+    "truth": "Iris-versicolor",
+    "x": [
+      6.4,
+      3.2,
+      4.5,
+      1.5
+    ]
+  },
+  {
+    "id": "F053",
+    "group": "G053",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      6.9,
+      3.1,
+      4.9,
+      1.5
+    ]
+  },
+  {
+    "id": "F054",
+    "group": "G054",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      5.5,
+      2.3,
+      4.0,
+      1.3
+    ]
+  },
+  {
+    "id": "F055",
+    "group": "G055",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      6.5,
+      2.8,
+      4.6,
+      1.5
+    ]
+  },
+  {
+    "id": "F056",
+    "group": "G056",
+    "split": "test",
+    "truth": "Iris-versicolor",
+    "x": [
+      5.7,
+      2.8,
+      4.5,
+      1.3
+    ]
+  },
+  {
+    "id": "F057",
+    "group": "G057",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      6.3,
+      3.3,
+      4.7,
+      1.6
+    ]
+  },
+  {
+    "id": "F058",
+    "group": "G058",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      4.9,
+      2.4,
+      3.3,
+      1.0
+    ]
+  },
+  {
+    "id": "F059",
+    "group": "G059",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      6.6,
+      2.9,
+      4.6,
+      1.3
+    ]
+  },
+  {
+    "id": "F060",
+    "group": "G060",
+    "split": "test",
+    "truth": "Iris-versicolor",
+    "x": [
+      5.2,
+      2.7,
+      3.9,
+      1.4
+    ]
+  },
+  {
+    "id": "F061",
+    "group": "G061",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      5.0,
+      2.0,
+      3.5,
+      1.0
+    ]
+  },
+  {
+    "id": "F062",
+    "group": "G062",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      5.9,
+      3.0,
+      4.2,
+      1.5
+    ]
+  },
+  {
+    "id": "F063",
+    "group": "G063",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      6.0,
+      2.2,
+      4.0,
+      1.0
+    ]
+  },
+  {
+    "id": "F064",
+    "group": "G064",
+    "split": "test",
+    "truth": "Iris-versicolor",
+    "x": [
+      6.1,
+      2.9,
+      4.7,
+      1.4
+    ]
+  },
+  {
+    "id": "F065",
+    "group": "G065",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      5.6,
+      2.9,
+      3.6,
+      1.3
+    ]
+  },
+  {
+    "id": "F066",
+    "group": "G066",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      6.7,
+      3.1,
+      4.4,
+      1.4
+    ]
+  },
+  {
+    "id": "F067",
+    "group": "G067",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      5.6,
+      3.0,
+      4.5,
+      1.5
+    ]
+  },
+  {
+    "id": "F068",
+    "group": "G068",
+    "split": "test",
+    "truth": "Iris-versicolor",
+    "x": [
+      5.8,
+      2.7,
+      4.1,
+      1.0
+    ]
+  },
+  {
+    "id": "F069",
+    "group": "G069",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      6.2,
+      2.2,
+      4.5,
+      1.5
+    ]
+  },
+  {
+    "id": "F070",
+    "group": "G070",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      5.6,
+      2.5,
+      3.9,
+      1.1
+    ]
+  },
+  {
+    "id": "F071",
+    "group": "G071",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      5.9,
+      3.2,
+      4.8,
+      1.8
+    ]
+  },
+  {
+    "id": "F072",
+    "group": "G072",
+    "split": "test",
+    "truth": "Iris-versicolor",
+    "x": [
+      6.1,
+      2.8,
+      4.0,
+      1.3
+    ]
+  },
+  {
+    "id": "F073",
+    "group": "G073",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      6.3,
+      2.5,
+      4.9,
+      1.5
+    ]
+  },
+  {
+    "id": "F074",
+    "group": "G074",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      6.1,
+      2.8,
+      4.7,
+      1.2
+    ]
+  },
+  {
+    "id": "F075",
+    "group": "G075",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      6.4,
+      2.9,
+      4.3,
+      1.3
+    ]
+  },
+  {
+    "id": "F076",
+    "group": "G076",
+    "split": "test",
+    "truth": "Iris-versicolor",
+    "x": [
+      6.6,
+      3.0,
+      4.4,
+      1.4
+    ]
+  },
+  {
+    "id": "F077",
+    "group": "G077",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      6.8,
+      2.8,
+      4.8,
+      1.4
+    ]
+  },
+  {
+    "id": "F078",
+    "group": "G078",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      6.7,
+      3.0,
+      5.0,
+      1.7
+    ]
+  },
+  {
+    "id": "F079",
+    "group": "G079",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      6.0,
+      2.9,
+      4.5,
+      1.5
+    ]
+  },
+  {
+    "id": "F080",
+    "group": "G080",
+    "split": "test",
+    "truth": "Iris-versicolor",
+    "x": [
+      5.7,
+      2.6,
+      3.5,
+      1.0
+    ]
+  },
+  {
+    "id": "F081",
+    "group": "G081",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      5.5,
+      2.4,
+      3.8,
+      1.1
+    ]
+  },
+  {
+    "id": "F082",
+    "group": "G082",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      5.5,
+      2.4,
+      3.7,
+      1.0
+    ]
+  },
+  {
+    "id": "F083",
+    "group": "G083",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      5.8,
+      2.7,
+      3.9,
+      1.2
+    ]
+  },
+  {
+    "id": "F084",
+    "group": "G084",
+    "split": "test",
+    "truth": "Iris-versicolor",
+    "x": [
+      6.0,
+      2.7,
+      5.1,
+      1.6
+    ]
+  },
+  {
+    "id": "F085",
+    "group": "G085",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      5.4,
+      3.0,
+      4.5,
+      1.5
+    ]
+  },
+  {
+    "id": "F086",
+    "group": "G086",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      6.0,
+      3.4,
+      4.5,
+      1.6
+    ]
+  },
+  {
+    "id": "F087",
+    "group": "G087",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      6.7,
+      3.1,
+      4.7,
+      1.5
+    ]
+  },
+  {
+    "id": "F088",
+    "group": "G088",
+    "split": "test",
+    "truth": "Iris-versicolor",
+    "x": [
+      6.3,
+      2.3,
+      4.4,
+      1.3
+    ]
+  },
+  {
+    "id": "F089",
+    "group": "G089",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      5.6,
+      3.0,
+      4.1,
+      1.3
+    ]
+  },
+  {
+    "id": "F090",
+    "group": "G090",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      5.5,
+      2.5,
+      4.0,
+      1.3
+    ]
+  },
+  {
+    "id": "F091",
+    "group": "G091",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      5.5,
+      2.6,
+      4.4,
+      1.2
+    ]
+  },
+  {
+    "id": "F092",
+    "group": "G092",
+    "split": "test",
+    "truth": "Iris-versicolor",
+    "x": [
+      6.1,
+      3.0,
+      4.6,
+      1.4
+    ]
+  },
+  {
+    "id": "F093",
+    "group": "G093",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      5.8,
+      2.6,
+      4.0,
+      1.2
+    ]
+  },
+  {
+    "id": "F094",
+    "group": "G094",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      5.0,
+      2.3,
+      3.3,
+      1.0
+    ]
+  },
+  {
+    "id": "F095",
+    "group": "G095",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      5.6,
+      2.7,
+      4.2,
+      1.3
+    ]
+  },
+  {
+    "id": "F096",
+    "group": "G096",
+    "split": "test",
+    "truth": "Iris-versicolor",
+    "x": [
+      5.7,
+      3.0,
+      4.2,
+      1.2
+    ]
+  },
+  {
+    "id": "F097",
+    "group": "G097",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      5.7,
+      2.9,
+      4.2,
+      1.3
+    ]
+  },
+  {
+    "id": "F098",
+    "group": "G098",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      6.2,
+      2.9,
+      4.3,
+      1.3
+    ]
+  },
+  {
+    "id": "F099",
+    "group": "G099",
+    "split": "train",
+    "truth": "Iris-versicolor",
+    "x": [
+      5.1,
+      2.5,
+      3.0,
+      1.1
+    ]
+  },
+  {
+    "id": "F100",
+    "group": "G100",
+    "split": "test",
+    "truth": "Iris-versicolor",
+    "x": [
+      5.7,
+      2.8,
+      4.1,
+      1.3
+    ]
+  },
+  {
+    "id": "F101",
+    "group": "G101",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      6.3,
+      3.3,
+      6.0,
+      2.5
+    ]
+  },
+  {
+    "id": "F102",
+    "group": "G102",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      5.8,
+      2.7,
+      5.1,
+      1.9
+    ]
+  },
+  {
+    "id": "F103",
+    "group": "G103",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      7.1,
+      3.0,
+      5.9,
+      2.1
+    ]
+  },
+  {
+    "id": "F104",
+    "group": "G104",
+    "split": "test",
+    "truth": "Iris-virginica",
+    "x": [
+      6.3,
+      2.9,
+      5.6,
+      1.8
+    ]
+  },
+  {
+    "id": "F105",
+    "group": "G105",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      6.5,
+      3.0,
+      5.8,
+      2.2
+    ]
+  },
+  {
+    "id": "F106",
+    "group": "G106",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      7.6,
+      3.0,
+      6.6,
+      2.1
+    ]
+  },
+  {
+    "id": "F107",
+    "group": "G107",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      4.9,
+      2.5,
+      4.5,
+      1.7
+    ]
+  },
+  {
+    "id": "F108",
+    "group": "G108",
+    "split": "test",
+    "truth": "Iris-virginica",
+    "x": [
+      7.3,
+      2.9,
+      6.3,
+      1.8
+    ]
+  },
+  {
+    "id": "F109",
+    "group": "G109",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      6.7,
+      2.5,
+      5.8,
+      1.8
+    ]
+  },
+  {
+    "id": "F110",
+    "group": "G110",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      7.2,
+      3.6,
+      6.1,
+      2.5
+    ]
+  },
+  {
+    "id": "F111",
+    "group": "G111",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      6.5,
+      3.2,
+      5.1,
+      2.0
+    ]
+  },
+  {
+    "id": "F112",
+    "group": "G112",
+    "split": "test",
+    "truth": "Iris-virginica",
+    "x": [
+      6.4,
+      2.7,
+      5.3,
+      1.9
+    ]
+  },
+  {
+    "id": "F113",
+    "group": "G113",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      6.8,
+      3.0,
+      5.5,
+      2.1
+    ]
+  },
+  {
+    "id": "F114",
+    "group": "G114",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      5.7,
+      2.5,
+      5.0,
+      2.0
+    ]
+  },
+  {
+    "id": "F115",
+    "group": "G115",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      5.8,
+      2.8,
+      5.1,
+      2.4
+    ]
+  },
+  {
+    "id": "F116",
+    "group": "G116",
+    "split": "test",
+    "truth": "Iris-virginica",
+    "x": [
+      6.4,
+      3.2,
+      5.3,
+      2.3
+    ]
+  },
+  {
+    "id": "F117",
+    "group": "G117",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      6.5,
+      3.0,
+      5.5,
+      1.8
+    ]
+  },
+  {
+    "id": "F118",
+    "group": "G118",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      7.7,
+      3.8,
+      6.7,
+      2.2
+    ]
+  },
+  {
+    "id": "F119",
+    "group": "G119",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      7.7,
+      2.6,
+      6.9,
+      2.3
+    ]
+  },
+  {
+    "id": "F120",
+    "group": "G120",
+    "split": "test",
+    "truth": "Iris-virginica",
+    "x": [
+      6.0,
+      2.2,
+      5.0,
+      1.5
+    ]
+  },
+  {
+    "id": "F121",
+    "group": "G121",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      6.9,
+      3.2,
+      5.7,
+      2.3
+    ]
+  },
+  {
+    "id": "F122",
+    "group": "G122",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      5.6,
+      2.8,
+      4.9,
+      2.0
+    ]
+  },
+  {
+    "id": "F123",
+    "group": "G123",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      7.7,
+      2.8,
+      6.7,
+      2.0
+    ]
+  },
+  {
+    "id": "F124",
+    "group": "G124",
+    "split": "test",
+    "truth": "Iris-virginica",
+    "x": [
+      6.3,
+      2.7,
+      4.9,
+      1.8
+    ]
+  },
+  {
+    "id": "F125",
+    "group": "G125",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      6.7,
+      3.3,
+      5.7,
+      2.1
+    ]
+  },
+  {
+    "id": "F126",
+    "group": "G126",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      7.2,
+      3.2,
+      6.0,
+      1.8
+    ]
+  },
+  {
+    "id": "F127",
+    "group": "G127",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      6.2,
+      2.8,
+      4.8,
+      1.8
+    ]
+  },
+  {
+    "id": "F128",
+    "group": "G128",
+    "split": "test",
+    "truth": "Iris-virginica",
+    "x": [
+      6.1,
+      3.0,
+      4.9,
+      1.8
+    ]
+  },
+  {
+    "id": "F129",
+    "group": "G129",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      6.4,
+      2.8,
+      5.6,
+      2.1
+    ]
+  },
+  {
+    "id": "F130",
+    "group": "G130",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      7.2,
+      3.0,
+      5.8,
+      1.6
+    ]
+  },
+  {
+    "id": "F131",
+    "group": "G131",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      7.4,
+      2.8,
+      6.1,
+      1.9
+    ]
+  },
+  {
+    "id": "F132",
+    "group": "G132",
+    "split": "test",
+    "truth": "Iris-virginica",
+    "x": [
+      7.9,
+      3.8,
+      6.4,
+      2.0
+    ]
+  },
+  {
+    "id": "F133",
+    "group": "G133",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      6.4,
+      2.8,
+      5.6,
+      2.2
+    ]
+  },
+  {
+    "id": "F134",
+    "group": "G134",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      6.3,
+      2.8,
+      5.1,
+      1.5
+    ]
+  },
+  {
+    "id": "F135",
+    "group": "G135",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      6.1,
+      2.6,
+      5.6,
+      1.4
+    ]
+  },
+  {
+    "id": "F136",
+    "group": "G136",
+    "split": "test",
+    "truth": "Iris-virginica",
+    "x": [
+      7.7,
+      3.0,
+      6.1,
+      2.3
+    ]
+  },
+  {
+    "id": "F137",
+    "group": "G137",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      6.3,
+      3.4,
+      5.6,
+      2.4
+    ]
+  },
+  {
+    "id": "F138",
+    "group": "G138",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      6.4,
+      3.1,
+      5.5,
+      1.8
+    ]
+  },
+  {
+    "id": "F139",
+    "group": "G139",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      6.0,
+      3.0,
+      4.8,
+      1.8
+    ]
+  },
+  {
+    "id": "F140",
+    "group": "G140",
+    "split": "test",
+    "truth": "Iris-virginica",
+    "x": [
+      6.9,
+      3.1,
+      5.4,
+      2.1
+    ]
+  },
+  {
+    "id": "F141",
+    "group": "G141",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      6.7,
+      3.1,
+      5.6,
+      2.4
+    ]
+  },
+  {
+    "id": "F142",
+    "group": "G142",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      6.9,
+      3.1,
+      5.1,
+      2.3
+    ]
+  },
+  {
+    "id": "F143",
+    "group": "G102",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      5.8,
+      2.7,
+      5.1,
+      1.9
+    ]
+  },
+  {
+    "id": "F144",
+    "group": "G143",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      6.8,
+      3.2,
+      5.9,
+      2.3
+    ]
+  },
+  {
+    "id": "F145",
+    "group": "G144",
+    "split": "test",
+    "truth": "Iris-virginica",
+    "x": [
+      6.7,
+      3.3,
+      5.7,
+      2.5
+    ]
+  },
+  {
+    "id": "F146",
+    "group": "G145",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      6.7,
+      3.0,
+      5.2,
+      2.3
+    ]
+  },
+  {
+    "id": "F147",
+    "group": "G146",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      6.3,
+      2.5,
+      5.0,
+      1.9
+    ]
+  },
+  {
+    "id": "F148",
+    "group": "G147",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      6.5,
+      3.0,
+      5.2,
+      2.0
+    ]
+  },
+  {
+    "id": "F149",
+    "group": "G148",
+    "split": "test",
+    "truth": "Iris-virginica",
+    "x": [
+      6.2,
+      3.4,
+      5.4,
+      2.3
+    ]
+  },
+  {
+    "id": "F150",
+    "group": "G149",
+    "split": "train",
+    "truth": "Iris-virginica",
+    "x": [
+      5.9,
+      3.0,
+      5.1,
+      1.8
+    ]
+  }
+]
